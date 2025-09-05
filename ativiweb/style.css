@@ -17,7 +17,6 @@ ul{
     list-style: none;
     display: flex;
     gap: 2rem;
-    font-weight: 500;
 }
 
 a{
@@ -129,7 +128,19 @@ body{
     justify-content: flex-start;
     align-items: center;
     background: linear-gradient(225deg, rgb(130,205,224), rgb(255,221,192));
-}
+    background: crimson;
+    border-radius: 15px;
+    position: relative;
+    animation: pular 6s infinite ease-in-out;
+    }
+
+    @keyframes pular {
+      0%   { top: 0; background: rgb(122, 118, 118); }
+      50%  { top: -50px; background: rgba(25, 0, 255, 0.219); }
+      100% { top: 0; background: rgb(121, 114, 114); }
+    }
+
+
 
 
 
